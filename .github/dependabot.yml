@@ -25,3 +25,8 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    # CodeQL fails unless init, analyze, and upload-sarif are the same version, so
+    # they have to arrive together.
+    groups:
+      codeql:
+        patterns: ["github/codeql-action/*"]
